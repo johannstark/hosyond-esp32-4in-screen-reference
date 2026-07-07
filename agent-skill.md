@@ -21,6 +21,7 @@ This skill provides essential hardware details and implementation patterns for t
 ### Pin Mapping
 
 **Display (ST7796S):**
+
 - **CS:** IO15
 - **DC (RS):** IO2
 - **RST:** -1 (Shared with ESP32 EN)
@@ -30,6 +31,7 @@ This skill provides essential hardware details and implementation patterns for t
 - **Backlight (BL):** IO27
 
 **Touch Screen (XPT2046):**
+
 - **CS:** IO33
 - **IRQ:** IO36
 - **DIN/DOUT/CLK:** Shared with display SPI pins
@@ -37,12 +39,14 @@ This skill provides essential hardware details and implementation patterns for t
 ### Free Pinouts (for Expansion)
 
 Based on the official ESP32E Resource Allocation:
+
 - **Completely Free:** IO39/IO35 (Input only), IO32, IO25, IO21
 - **Conditionally Free:** IO18, IO19, IO23 (if no MicroSD card used), IO1, IO3 (if no Hardware Serial used).
 
 ### Using the docs/ Directory
 
 The `docs/` directory contains crucial original hardware information directly from the manufacturer. When working on advanced features or troubleshooting, always reference:
+
 - `ST7796S_Datasheet.pdf` / `ESP32E_Datasheet.pdf` for low-level register behaviors.
 - `ESP32E_ResourceAllocation.xlsx` for complex pin reassignments.
 - `4.in_ESP32E_UserManual.pdf` for default hardware capabilities.

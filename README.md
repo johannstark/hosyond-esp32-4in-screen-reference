@@ -57,20 +57,20 @@ Based on the manufacturer's [resource allocation sheet](/docs/ESP32E_ResourceAll
 
 The `tft-basic-demo` project is a fully functional drawing application. It demonstrates:
 
-- How to initialize the ST7796S display using the **manufacturer's exact initialization sequence** (applied as a runtime override in `main.cpp` using `applyHosyondInit()`, ensuring 100% portability without hacking library files).
-- How to explicitly turn on the display backlight via `IO27`.
-- How to read touch coordinates using the XPT2046 controller and map them to the screen using precise calibration data.
-- How to use Bresenham's line algorithm to draw smooth, continuous lines between touch points, avoiding gaps when drawing fast.
-- A functional "Clear" button rendered on the screen.
+* How to initialize the ST7796S display using the **manufacturer's exact initialization sequence** (applied as a runtime override in `main.cpp` using `applyHosyondInit()`, ensuring 100% portability without hacking library files).
+* How to explicitly turn on the display backlight via `IO27`.
+* How to read touch coordinates using the XPT2046 controller and map them to the screen using precise calibration data.
+* How to use Bresenham's line algorithm to draw smooth, continuous lines between touch points, avoiding gaps when drawing fast.
+* A functional "Clear" button rendered on the screen.
 
 ### Demo 2: LVGL Basics
 
 The `lvgl-basics-demo` project is a minimum LVGL port for this hardware. It demonstrates:
 
-- Display flush callback (`LVGL` -> `TFT_eSPI`).
-- Touch input callback (`TFT_eSPI` -> `LVGL`).
-- LVGL tick and timer handling in the standard Arduino loop.
-- A small interactive UI with events, including a switch, slider, and progress bar that update dynamically.
+* Display flush callback (`LVGL` -> `TFT_eSPI`).
+* Touch input callback (`TFT_eSPI` -> `LVGL`).
+* LVGL tick and timer handling in the standard Arduino loop.
+* A small interactive UI with events, including a switch, slider, and progress bar that update dynamically.
 
 ## AI Agent Skill
 
@@ -83,9 +83,10 @@ This repository includes a custom skill for AI Agents (like Gemini/Antigravity) 
 3. The agent will now automatically trigger this skill when you mention the Hosyond display, ST7796S, or related keywords, providing it with context on the hardware pinouts, PlatformIO requirements, and TFT/LVGL code patterns.
 
 For platform-specific instructions on installing skills, please reference the official documentation:
-- [Claude Agent Skills](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview)
-- [Antigravity Skills](https://antigravity.google/docs/skills)
-- [GitHub Copilot Custom Skills](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/add-skills)
+
+* [Claude Agent Skills](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview)
+* [Antigravity Skills](https://antigravity.google/docs/skills)
+* [GitHub Copilot Custom Skills](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/add-skills)
 
 ***
 
